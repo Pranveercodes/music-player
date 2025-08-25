@@ -20,7 +20,7 @@ let currsong= new Audio();
    currsong.src = "/songs/" + track;
    if(!pause){
      currsong.play();
-     play.src="pause.svg";
+     play.src="IMAGE/pause.svg";
 
    }
   document.querySelector(".songinfo").innerHTML=track;
@@ -54,14 +54,14 @@ async function fetchsong() {
   let songul = lists.getElementsByTagName("ul")[0];
   for (const song of songs){
     songul.innerHTML=songul.innerHTML+ ` <li>  
-     <img class="music" src="music.svg">
+     <img class="music" src="IMAGE/music.svg">
             <div class="border">
                 <div>${song}</div>
             </div>
 
 
             <div class="track">
-                <img src="play.svg">
+                <img src="IMAGE/play.svg">
             </div>
             </li>`;
   }
@@ -78,13 +78,13 @@ async function fetchsong() {
 play.addEventListener("click",()=>{
   if(currsong.paused){
     currsong.play();
-    play.src="pause.svg";
+    play.src="IMAGE/pause.svg";
     
   
   }
   else{
     currsong.pause();
-    play.src="play.svg";
+    play.src="IMAGE/play.svg";
   }
 })    
 
